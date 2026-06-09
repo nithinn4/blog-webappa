@@ -1,0 +1,110 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Blog</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background:#f5f5f5;
+        }
+
+        .header{
+            background:#24363a;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .header h1{
+            margin-bottom:10px;
+        }
+
+        .container{
+            width:80%;
+            margin:30px auto;
+        }
+
+        .blog-card{
+            background:white;
+            margin-bottom:25px;
+            padding:20px;
+            border-radius:5px;
+        }
+
+        .blog-card img{
+            width:100%;
+            height:300px;
+            object-fit:cover;
+        }
+
+        .blog-card h2{
+            margin:15px 0;
+            color:#24363a;
+        }
+
+        .blog-card p{
+            line-height:1.6;
+        }
+
+        .read-more{
+            display:inline-block;
+            margin-top:15px;
+            padding:10px 20px;
+            background:#24363a;
+            color:white;
+            text-decoration:none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Food Blog</h1>
+        <p>Discover delicious meals and recipes</p>
+    </div>
+
+    <div class="container">
+
+        <div class="blog-card">
+            <img src="{% static 'images/photo2.jpg' %}" alt="Food">
+            <h2>Top 5 Asian Dishes You Must Try</h2>
+            <p>
+                Asian cuisine is famous for its rich flavors and unique ingredients.
+                From sushi to fried rice, these dishes are loved all around the world.
+            </p>
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <img src="{% static 'images/photo3.jpg' %}" alt="Food">
+            <h2>Healthy Eating Tips for Everyday Life</h2>
+            <p>
+                Eating healthy doesn't have to be difficult. Learn simple habits
+                that can improve your diet and overall well-being.
+            </p>
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <img src="{% static 'images/photo4.jpg' %}" alt="Food">
+            <h2>Best Street Foods Around Asia</h2>
+            <p>
+                Street food is a huge part of Asian culture. Explore some of the
+                most popular and delicious street foods from different countries.
+            </p>
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+    <style>
+body{
+    font-family:Arial, sans-serif;
+    background-image:url("{% static 'photo1.png.jpg' %}");
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width:350px;
+    margin:100px auto;
+    padding:30px;
+    background:rgba(255,255,255,0.9);
+    border-radius:8px;
+    
+}
+
+h2{
+    text-align:center;
+    color:#24363a;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    box-sizing:border-box;
+    border:1px solid #bfcfc9;
+
+}
+
+
+
+button{
+    width:100%;
+    padding:12px;
+    background:#24363a;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#2f494e;
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Register</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password" >
+        <input type="password" placeholder="Confirm Password" required>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>

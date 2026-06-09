@@ -1,0 +1,95 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+.bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-image:url("{% static 'photo1.png.jpg' %}");
+    background-size:cover;
+    background-position:center;
+    filter:blur(5px);
+    z-index:-1;
+}
+
+
+      .container{
+    width:300px;
+    margin:100px auto;
+    padding:20px;
+    background:white;
+    border:1px solid #ccc;
+    border-radius:15px;
+    backdrop-filter:blur(5px);
+    align-items:center;
+}
+    
+
+
+        h2{
+            text-align:center;
+            color:#24363a;
+        }
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    box-sizing:border-box;
+    border-radius:20px;
+}
+
+       button{
+    width:100%;
+    padding:10px;
+    background:#24363a;
+    color:white;
+    border:none;
+    border-radius:20px;
+}
+
+        button:hover{
+            background:#2f494e;
+        }
+
+        p{
+            text-align:center;
+            margin-top:15px;
+        }
+
+        a{
+            color:#24363a;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+
+   <body>
+
+    <div class="bg"></div>
+
+    <div class="container">
+        <h2>Login</h2>
+
+        <form>
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="regform.html">Register</a>
+        </p>
+    </div>
+
+
+</body>
+</html>
